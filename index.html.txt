@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Red Rock Performance & Recovery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Red Rock Performance & Recovery – Auto Custom Shop & 24/7 Wrecker Service in Tishomingo, Oklahoma." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- 24/7 Banner -->
+<div class="banner">
+  🚨 24/7 TOWING & ROADSIDE ASSISTANCE — CALL <a href="tel:5802190452">580‑219‑0452</a> 🚨
+</div>
+
+<!-- Hero -->
+<section class="hero">
+  <img src="red-rock-logo.png" alt="Red Rock Performance & Recovery Logo" class="logo" />
+
+  <h1>Red Rock Performance & Recovery</h1>
+  <h2>Auto Custom Shop & Wrecker Service</h2>
+
+  <p>
+    Custom auto work, mechanical repairs, and 24/7 towing proudly serving
+    Tishomingo, Oklahoma and surrounding areas.
+  </p>
+
+  <div class="buttons">
+    <a href="tel:5802190452" class="btn primary">📞 580‑219‑0452</a>
+    <a href="tel:5806184177" class="btn secondary">📞 580‑618‑4177</a>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services">
+  <h2>Our Services</h2>
+
+  <div class="service-grid">
+    <div class="card">
+      <h3>Custom & Performance</h3>
+      <ul>
+        <li>Lift kits</li>
+        <li>Leveling kits</li>
+        <li>Custom bumpers</li>
+        <li>Wheels & tires</li>
+        <li>Lighting kits</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Maintenance & Repairs</h3>
+      <ul>
+        <li>Oil changes</li>
+        <li>Small repairs</li>
+        <li>Diagnostics</li>
+        <li>Brake & suspension work</li>
+        <li>General maintenance</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Wrecker & Towing</h3>
+      <ul>
+        <li>24/7 emergency towing</li>
+        <li>Roadside assistance</li>
+        <li>Vehicle recovery</li>
+        <li>Local & short‑distance tows</li>
+        <li>Off‑road recovery</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="about">
+  <h2>About Red Rock</h2>
+  <p>
+    Red Rock Performance & Recovery is a locally owned auto custom shop and
+    wrecker service based in Tishomingo, Oklahoma. We focus on quality work,
+    fast response times, and honest service.
+  </p>
+</section>
+
+<!-- Contact -->
+<section class="contact">
+  <h2>Contact & Location</h2>
+
+  <p>📍 104 N Johnston St, Tishomingo, OK 73460</p>
+  <p>📧 <a href="mailto:redrockperformance@outlook.com">redrockperformance@outlook.com</a></p>
+
+  <div class="buttons">
+    <a href="tel:5802190452" class="btn primary">📞 580‑219‑0452</a>
+    <a href="tel:5806184177" class="btn primary">📞 580‑618‑4177</a>
+  </div>
+
+  <!-- Google Maps -->
+  <iframe
+    src="https://www.google.com/maps?q=104%20N%20Johnston%20St%20Tishomingo%20OK%2073460&output=embed"
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</section>
+
+<footer>
+  © <span id="year"></span> Red Rock Performance & Recovery · Tishomingo, OK
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
